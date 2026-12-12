@@ -1,1 +1,2 @@
-# undo-ringbuffer
+Sit back and watch a fixed-memory, O(1) Undo/Redo Ring Buffer come together from scratch—soft mechanical keyboard typing, calm line-by-line explanations, and zero visual clutter. Tonight we replace unbounded Undo/Redo stacks with a single circular array (CommandHistory) that caps memory cleanly, wraps in constant time, and nulls abandoned redo branches so the GC never leaks stale command objects.
+watch here: https://youtu.be/UixNXQ4MwiA
